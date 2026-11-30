@@ -33,7 +33,8 @@ npm start          # sirve en http://localhost:8080
 
 Para usarla en el móvil hay que publicarla por HTTPS; al ser estática vale cualquier alojamiento,
 por ejemplo GitHub Pages (Settings → Pages → *Deploy from a branch* → raíz del repositorio).
-Tras la primera visita queda en caché y se puede instalar («Añadir a pantalla de inicio»).
+Tras la primera visita queda en caché y se puede instalar con el botón «Instalar como aplicación»
+de la pantalla de inicio (en Safari y Firefox el botón muestra los pasos a seguir en el menú).
 
 1. **Calibrar cámara** (recomendado, una vez por cámara): apunta a una escena lejana con detalle,
    pulsa «Calibrar» y gira despacio hacia un lado y luego hacia arriba, sin desplazarte.

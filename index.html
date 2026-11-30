@@ -9,6 +9,10 @@
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Pano 360">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <link rel="stylesheet" href="css/app.css">
 </head>
 <body>
@@ -23,6 +27,7 @@
       <button id="btn-new" class="primary big">Nueva captura 360°</button>
       <button id="btn-calib" class="big">Calibrar cámara</button>
       <button id="btn-import">Importar ZIP de partes</button>
+      <button id="btn-install" hidden>Instalar como aplicación</button>
       <input id="file-import" type="file" accept=".zip,application/zip" hidden>
     </div>
     <p id="calib-status" class="muted"></p>
@@ -156,6 +161,15 @@
       <label class="check"><input id="set-gps" type="checkbox"> Guardar ubicación GPS en los metadatos</label>
       <label class="check"><input id="set-keep" type="checkbox"> Conservar las fotos individuales tras coser</label>
       <button class="primary" value="ok">Hecho</button>
+    </form>
+  </dialog>
+
+  <dialog id="dlg-install">
+    <form method="dialog">
+      <h2>Instalar como aplicación</h2>
+      <p id="install-steps"></p>
+      <p class="muted small">Una vez instalada se abre a pantalla completa y funciona sin conexión.</p>
+      <button class="primary" value="ok">Entendido</button>
     </form>
   </dialog>
 

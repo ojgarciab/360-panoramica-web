@@ -10,6 +10,7 @@ import { makeZip } from './zip.js';
 import { importExport } from './import.js';
 import * as db from './db.js';
 import { VERSION } from './version.js';
+import { setupInstall } from './install.js';
 
 const $ = (id) => document.getElementById(id);
 const SETTINGS_KEY = 'pano360.ajustes.v1';
@@ -305,6 +306,7 @@ async function init() {
     }).catch(() => {});
   }
   $('version-info').textContent = `Versión ${VERSION}`;
+  setupInstall(toast);
   if (!window.isSecureContext) toast('La cámara y los sensores sólo funcionan sobre HTTPS o localhost.', 8000);
   await showHome();
   window.__pano = app; // para depuración y pruebas automáticas
